@@ -276,3 +276,68 @@
 ## 没找到的（已跳过）
 - 拥抱、击掌、双手合十拜托、歪头疑惑、靠栏杆远眺、冷得发抖、偶像舞、敲门、记事板：Mixamo 上没有对应动作
 - 用相近的动作替代了一部分：握手（男女两边）、拍背、接过东西、坐着搓手臂（冷/不安）、手搭凉棚远眺
+
+## 23_Gunplay_Pistol
+
+- Pistol Idle.fbx — 举枪站着待机
+- Shooting.fbx — 站着开枪（点射）
+- Gunplay.fbx — 站着开枪（连射/战术射击）
+- Pistol Run.fbx — 持枪跑（原地）
+- Pistol Walk.fbx — 持枪走（原地）
+- Pistol Strafe Left.fbx — 持枪向左侧移（原地）
+- Pistol Strafe Right.fbx — 持枪向右侧移（原地）
+- Pistol Kneeling Idle.fbx — 单膝跪着瞄准
+- Running Slide.fbx — 跑动滑铲
+- Stand To Cover.fbx — 躲进掩体
+- Cover To Stand.fbx — 出掩体
+- Cover Idle.fbx — 掩体后待机
+
+## 24_Gunplay_Rifle
+
+- Rifle Aiming Idle.fbx — 长枪举枪瞄准
+- Firing Rifle.fbx — 长枪开枪
+- Rifle Run.fbx — 长枪持枪跑（原地）
+- Rifle Walk.fbx — 长枪持枪逼近（原地）
+- Reloading.fbx — 换弹
+- Rifle Punch.fbx — 枪托砸/撞击
+- Toss Grenade.fbx — 持枪投掷手雷
+- Death From The Front.fbx — 正面中枪倒地
+- Death From Right.fbx — 右侧中枪倒地
+- Death From Front Headshot.fbx — 正面爆头倒地
+- Flying Back Death.fbx — 被打飞倒地
+- Death From The Back.fbx — 背后中枪倒地
+- Shoulder Hit And Fall.fbx — 肩部中弹倒地
+
+## 25_Action_Plus
+
+- Stand To Roll.fbx — 站立翻滚闪避
+- Stand To Crouch.fbx — 站立到蹲下
+- Crouch To Stand.fbx — 蹲下到站立
+- Injured Run.fbx — 受伤奔跑（原地）
+- Left Strafe.fbx — 跑步向左侧移（原地）
+- Right Strafe.fbx — 跑步向右侧移（原地）
+- Low Crawl.fbx — 匍匐前进（原地）
+- Backflip.fbx — 后空翻
+- Freehang Climb.fbx — 边缘悬挂爬上
+- Sword And Shield Idle.fbx — 剑盾待机
+- Sword And Shield Block.fbx — 剑盾格挡
+- Uppercut.fbx — 上勾拳
+- Roundhouse Kick.fbx — 回旋踢
+- Stumble Backwards.fbx — 受击向后踉跄摔倒
+
+## 26_Character_Daily_Plus
+
+- Reacting.fbx — 突然惊吓反应
+- Agony.fbx — 痛苦抱头挣扎
+- Standing Arguing.fbx — 站着争吵/辩论
+- Yelling.fbx — 怒吼/大喊
+- Holding Walk.fbx — 搬运物品走路（原地）
+- Lifting.fbx — 弯腰拾起/抬起端详
+- Sitting Angry.fbx — 坐着生气
+- Sitting Disbelief.fbx — 坐着难以置信
+- Drunk Walk.fbx — 醉酒走路（原地）
+- Swagger Walk.fbx — 自信大摇大摆走（原地）
+- Catwalk Walk Forward.fbx — 走秀/模特步（原地）
+- Zombie Walk.fbx — 丧尸走路（原地）
+- Zombie Attack.fbx — 丧尸挥爪攻击
+- Guitar Playing.fbx — 弹吉他

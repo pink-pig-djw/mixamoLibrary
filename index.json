@@ -1,1603 +1,2026 @@
 [
- {
-  "file": "01_Idle/Breathing Idle.fbx",
-  "name": "Breathing Idle",
-  "zh": "呼吸待机（带X Bot模型，可作参考骨骼）",
-  "category": "01_Idle",
-  "inPlace": false,
-  "withSkin": true
- },
- {
-  "file": "01_Idle/Happy Idle.fbx",
-  "name": "Happy Idle",
-  "zh": "开心待机",
-  "category": "01_Idle",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "01_Idle/Sad Idle.fbx",
-  "name": "Sad Idle",
-  "zh": "难过待机",
-  "category": "01_Idle",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "01_Idle/Looking Around.fbx",
-  "name": "Looking Around",
-  "zh": "东张西望",
-  "category": "01_Idle",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "01_Idle/Bored.fbx",
-  "name": "Bored",
-  "zh": "无聊",
-  "category": "01_Idle",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "01_Idle/Yawn.fbx",
-  "name": "Yawn",
-  "zh": "打哈欠",
-  "category": "01_Idle",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Walking.fbx",
-  "name": "Walking",
-  "zh": "走路",
-  "category": "02_Locomotion",
-  "inPlace": true,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Running.fbx",
-  "name": "Running",
-  "zh": "跑步",
-  "category": "02_Locomotion",
-  "inPlace": true,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Fast Run.fbx",
-  "name": "Fast Run",
-  "zh": "快跑",
-  "category": "02_Locomotion",
-  "inPlace": true,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Walking Backwards.fbx",
-  "name": "Walking Backwards",
-  "zh": "后退走",
-  "category": "02_Locomotion",
-  "inPlace": true,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Left Strafe Walking.fbx",
-  "name": "Left Strafe Walking",
-  "zh": "向左侧移",
-  "category": "02_Locomotion",
-  "inPlace": true,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Right Strafe Walking.fbx",
-  "name": "Right Strafe Walking",
-  "zh": "向右侧移",
-  "category": "02_Locomotion",
-  "inPlace": true,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Crouched Walking.fbx",
-  "name": "Crouched Walking",
-  "zh": "蹲走",
-  "category": "02_Locomotion",
-  "inPlace": true,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Jogging.fbx",
-  "name": "Jogging",
-  "zh": "慢跑",
-  "category": "02_Locomotion",
-  "inPlace": true,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Sneak Walk.fbx",
-  "name": "Sneak Walk",
-  "zh": "潜行",
-  "category": "02_Locomotion",
-  "inPlace": true,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Running Backward.fbx",
-  "name": "Running Backward",
-  "zh": "后退跑",
-  "category": "02_Locomotion",
-  "inPlace": true,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Left Turn.fbx",
-  "name": "Left Turn",
-  "zh": "左转身",
-  "category": "02_Locomotion",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "02_Locomotion/Right Turn.fbx",
-  "name": "Right Turn",
-  "zh": "右转身",
-  "category": "02_Locomotion",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "03_Jump_Climb/Jump.fbx",
-  "name": "Jump",
-  "zh": "原地跳",
-  "category": "03_Jump_Climb",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "03_Jump_Climb/Jumping.fbx",
-  "name": "Jumping",
-  "zh": "跳跃",
-  "category": "03_Jump_Climb",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "03_Jump_Climb/Falling Idle.fbx",
-  "name": "Falling Idle",
-  "zh": "下落中",
-  "category": "03_Jump_Climb",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "03_Jump_Climb/Falling To Landing.fbx",
-  "name": "Falling To Landing",
-  "zh": "下落着地",
-  "category": "03_Jump_Climb",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "03_Jump_Climb/Running Jump.fbx",
-  "name": "Running Jump",
-  "zh": "助跑跳",
-  "category": "03_Jump_Climb",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "03_Jump_Climb/Sprinting Forward Roll.fbx",
-  "name": "Sprinting Forward Roll",
-  "zh": "前滚翻",
-  "category": "03_Jump_Climb",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "03_Jump_Climb/Climbing Ladder.fbx",
-  "name": "Climbing Ladder",
-  "zh": "爬梯子",
-  "category": "03_Jump_Climb",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "03_Jump_Climb/Climbing.fbx",
-  "name": "Climbing",
-  "zh": "攀爬墙壁",
-  "category": "03_Jump_Climb",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "03_Jump_Climb/Braced Hang.fbx",
-  "name": "Braced Hang",
-  "zh": "挂在边缘",
-  "category": "03_Jump_Climb",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "03_Jump_Climb/Jumping Down.fbx",
-  "name": "Jumping Down",
-  "zh": "往下跳",
-  "category": "03_Jump_Climb",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Punching.fbx",
-  "name": "Punching",
-  "zh": "出拳",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Mma Kick.fbx",
-  "name": "Mma Kick",
-  "zh": "踢腿",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Sword And Shield Slash.fbx",
-  "name": "Sword And Shield Slash",
-  "zh": "剑盾挥砍",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Great Sword Slash.fbx",
-  "name": "Great Sword Slash",
-  "zh": "大剑挥砍",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Standing 1H Magic Attack 01.fbx",
-  "name": "Standing 1H Magic Attack 01",
-  "zh": "单手施法",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Standing Draw Arrow.fbx",
-  "name": "Standing Draw Arrow",
-  "zh": "拉弓射箭",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Block.fbx",
-  "name": "Block",
-  "zh": "格挡",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Dodging.fbx",
-  "name": "Dodging",
-  "zh": "闪避",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Hit Reaction.fbx",
-  "name": "Hit Reaction",
-  "zh": "受击",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Head Hit.fbx",
-  "name": "Head Hit",
-  "zh": "头部受击",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Falling Back Death.fbx",
-  "name": "Falling Back Death",
-  "zh": "向后倒地死亡",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Dying.fbx",
-  "name": "Dying",
-  "zh": "死亡",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Getting Up.fbx",
-  "name": "Getting Up",
-  "zh": "从地上起身",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "04_Combat/Knocked Down.fbx",
-  "name": "Knocked Down",
-  "zh": "被击倒",
-  "category": "04_Combat",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Opening.fbx",
-  "name": "Opening",
-  "zh": "开门/开东西",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Picking Up.fbx",
-  "name": "Picking Up",
-  "zh": "捡起物品",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Button Pushing.fbx",
-  "name": "Button Pushing",
-  "zh": "按按钮",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Pushing.fbx",
-  "name": "Pushing",
-  "zh": "推",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Pull Heavy Object.fbx",
-  "name": "Pull Heavy Object",
-  "zh": "拖拽重物",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Pulling Lever.fbx",
-  "name": "Pulling Lever",
-  "zh": "拉拉杆",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Stand To Sit.fbx",
-  "name": "Stand To Sit",
-  "zh": "坐下",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Sit To Stand.fbx",
-  "name": "Sit To Stand",
-  "zh": "站起",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Sitting Idle.fbx",
-  "name": "Sitting Idle",
-  "zh": "坐着待机",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Laying Idle.fbx",
-  "name": "Laying Idle",
-  "zh": "躺着待机",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Laying Sleeping.fbx",
-  "name": "Laying Sleeping",
-  "zh": "躺着睡觉",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "05_Interact/Sleeping Idle.fbx",
-  "name": "Sleeping Idle",
-  "zh": "睡觉",
-  "category": "05_Interact",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Waving.fbx",
-  "name": "Waving",
-  "zh": "挥手",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Head Nod Yes.fbx",
-  "name": "Head Nod Yes",
-  "zh": "点头",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Shaking Head No.fbx",
-  "name": "Shaking Head No",
-  "zh": "摇头",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Clapping.fbx",
-  "name": "Clapping",
-  "zh": "鼓掌",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Cheering.fbx",
-  "name": "Cheering",
-  "zh": "欢呼",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Crying.fbx",
-  "name": "Crying",
-  "zh": "哭",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Angry.fbx",
-  "name": "Angry",
-  "zh": "生气",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Thinking.fbx",
-  "name": "Thinking",
-  "zh": "思考",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Talking.fbx",
-  "name": "Talking",
-  "zh": "说话手势",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Shrugging.fbx",
-  "name": "Shrugging",
-  "zh": "耸肩",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Bashful.fbx",
-  "name": "Bashful",
-  "zh": "害羞",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Excited.fbx",
-  "name": "Excited",
-  "zh": "兴奋",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Victory.fbx",
-  "name": "Victory",
-  "zh": "胜利",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Salute.fbx",
-  "name": "Salute",
-  "zh": "敬礼",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Pointing.fbx",
-  "name": "Pointing",
-  "zh": "指向",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Laughing.fbx",
-  "name": "Laughing",
-  "zh": "大笑",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Blow A Kiss.fbx",
-  "name": "Blow A Kiss",
-  "zh": "飞吻",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "06_Emote/Surprised.fbx",
-  "name": "Surprised",
-  "zh": "惊讶",
-  "category": "06_Emote",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "07_Dance/Hip Hop Dancing.fbx",
-  "name": "Hip Hop Dancing",
-  "zh": "嘻哈舞",
-  "category": "07_Dance",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "07_Dance/Samba Dancing.fbx",
-  "name": "Samba Dancing",
-  "zh": "桑巴舞",
-  "category": "07_Dance",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "07_Dance/Silly Dancing.fbx",
-  "name": "Silly Dancing",
-  "zh": "搞怪舞",
-  "category": "07_Dance",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "08_Daily/Drinking.fbx",
-  "name": "Drinking",
-  "zh": "喝东西",
-  "category": "08_Daily",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "08_Daily/Talking On Phone.fbx",
-  "name": "Talking On Phone",
-  "zh": "打电话",
-  "category": "08_Daily",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "08_Daily/Texting While Standing.fbx",
-  "name": "Texting While Standing",
-  "zh": "站着看手机/打字",
-  "category": "08_Daily",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "08_Daily/Arm Stretching.fbx",
-  "name": "Arm Stretching",
-  "zh": "伸懒腰",
-  "category": "08_Daily",
-  "inPlace": false,
-  "withSkin": false
- },
- {
-  "file": "08_Daily/Typing.fbx",
-  "name": "Typing",
-  "zh": "打字（坐姿）",
-  "category": "08_Daily",
-  "inPlace": false,
-  "withSkin": false
- },
-
-  {
-    "file": "09_Female_Locomotion/Female Idle To Walk.fbx",
-    "name": "Female Idle To Walk",
-    "zh": "女生从站立到起步",
-    "category": "09_Female_Locomotion",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "09_Female_Locomotion/Female Standing Pose - Arms Down.fbx",
-    "name": "Female Standing Pose - Arms Down",
-    "zh": "女生站姿（手自然下垂）",
-    "category": "09_Female_Locomotion",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "09_Female_Locomotion/Female Standing Pose - Hands On Hips.fbx",
-    "name": "Female Standing Pose - Hands On Hips",
-    "zh": "女生站姿（叉腰回头看）",
-    "category": "09_Female_Locomotion",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "09_Female_Locomotion/Female Standing Pose - Legs Crossed.fbx",
-    "name": "Female Standing Pose - Legs Crossed",
-    "zh": "女生站姿（交叉腿单手叉腰）",
-    "category": "09_Female_Locomotion",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "09_Female_Locomotion/Female Start Walking.fbx",
-    "name": "Female Start Walking",
-    "zh": "女生起步",
-    "category": "09_Female_Locomotion",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "09_Female_Locomotion/Female Stop Walking.fbx",
-    "name": "Female Stop Walking",
-    "zh": "女生停下",
-    "category": "09_Female_Locomotion",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "09_Female_Locomotion/Female Walk.fbx",
-    "name": "Female Walk",
-    "zh": "女生走路",
-    "category": "09_Female_Locomotion",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "09_Female_Locomotion/Happy Walk Backward.fbx",
-    "name": "Happy Walk Backward",
-    "zh": "开心地后退",
-    "category": "09_Female_Locomotion",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "09_Female_Locomotion/Happy Walk.fbx",
-    "name": "Happy Walk",
-    "zh": "开心地走",
-    "category": "09_Female_Locomotion",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "09_Female_Locomotion/Sad Walk.fbx",
-    "name": "Sad Walk",
-    "zh": "低落地走",
-    "category": "09_Female_Locomotion",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "10_Transitions/Kneeling Down.fbx",
-    "name": "Kneeling Down",
-    "zh": "站着跪下",
-    "category": "10_Transitions",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "10_Transitions/Run To Stop.fbx",
-    "name": "Run To Stop",
-    "zh": "跑步急停",
-    "category": "10_Transitions",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "10_Transitions/Stand Up - From Back.fbx",
-    "name": "Stand Up - From Back",
-    "zh": "仰躺起身",
-    "category": "10_Transitions",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "10_Transitions/Stand Up - From Seated.fbx",
-    "name": "Stand Up - From Seated",
-    "zh": "从坐姿站起",
-    "category": "10_Transitions",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "10_Transitions/Stand Up - From Stomach.fbx",
-    "name": "Stand Up - From Stomach",
-    "zh": "趴着起身",
-    "category": "10_Transitions",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "10_Transitions/Walking Left Turn.fbx",
-    "name": "Walking Left Turn",
-    "zh": "边走边左转（镜像即右转）",
-    "category": "10_Transitions",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "10_Transitions/Walking Turn 180.fbx",
-    "name": "Walking Turn 180",
-    "zh": "边走边转身180度",
-    "category": "10_Transitions",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "11_Seaside/Fishing Cast.fbx",
-    "name": "Fishing Cast",
-    "zh": "钓鱼抛竿收线",
-    "category": "11_Seaside",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "11_Seaside/Fishing Idle.fbx",
-    "name": "Fishing Idle",
-    "zh": "钓鱼等待",
-    "category": "11_Seaside",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "11_Seaside/Frisbee Throw.fbx",
-    "name": "Frisbee Throw",
-    "zh": "扔飞盘",
-    "category": "11_Seaside",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "11_Seaside/Lying Down.fbx",
-    "name": "Lying Down",
-    "zh": "躺下",
-    "category": "11_Seaside",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "11_Seaside/Swimming To Edge.fbx",
-    "name": "Swimming To Edge",
-    "zh": "游到岸边",
-    "category": "11_Seaside",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "11_Seaside/Swimming.fbx",
-    "name": "Swimming",
-    "zh": "游泳",
-    "category": "11_Seaside",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "11_Seaside/Throw.fbx",
-    "name": "Throw",
-    "zh": "扔东西",
-    "category": "11_Seaside",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "11_Seaside/Treading Water.fbx",
-    "name": "Treading Water",
-    "zh": "水中漂浮/踩水",
-    "category": "11_Seaside",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Acknowledging.fbx",
-    "name": "Acknowledging",
-    "zh": "表示知道了",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Agreeing.fbx",
-    "name": "Agreeing",
-    "zh": "附和点头",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Annoyed Head Shake.fbx",
-    "name": "Annoyed Head Shake",
-    "zh": "不耐烦摇头",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Beckoning.fbx",
-    "name": "Beckoning",
-    "zh": "坐着招手叫人过来",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Cheering While Sitting.fbx",
-    "name": "Cheering While Sitting",
-    "zh": "坐着欢呼",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Disappointed.fbx",
-    "name": "Disappointed",
-    "zh": "失望",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Hand Raising.fbx",
-    "name": "Hand Raising",
-    "zh": "举手",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Look Away Gesture.fbx",
-    "name": "Look Away Gesture",
-    "zh": "移开视线",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Nervously Look Around.fbx",
-    "name": "Nervously Look Around",
-    "zh": "紧张地四处看",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Relieved Sigh.fbx",
-    "name": "Relieved Sigh",
-    "zh": "松一口气",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Sitting Laughing.fbx",
-    "name": "Sitting Laughing",
-    "zh": "坐着笑",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Sitting Talking.fbx",
-    "name": "Sitting Talking",
-    "zh": "坐着聊天",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Talking - Funny.fbx",
-    "name": "Talking - Funny",
-    "zh": "边说边觉得好笑",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "12_Dialogue/Thankful.fbx",
-    "name": "Thankful",
-    "zh": "道谢",
-    "category": "12_Dialogue",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "13_Japanese/Kneeling Idle.fbx",
-    "name": "Kneeling Idle",
-    "zh": "跪着待机",
-    "category": "13_Japanese",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "13_Japanese/Praying.fbx",
-    "name": "Praying",
-    "zh": "站着祈祷（神社参拜）",
-    "category": "13_Japanese",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "13_Japanese/Quick Formal Bow.fbx",
-    "name": "Quick Formal Bow",
-    "zh": "正式鞠躬",
-    "category": "13_Japanese",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "13_Japanese/Quick Informal Bow.fbx",
-    "name": "Quick Informal Bow",
-    "zh": "随意点头鞠躬",
-    "category": "13_Japanese",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "13_Japanese/Standing Greeting.fbx",
-    "name": "Standing Greeting",
-    "zh": "站着打招呼",
-    "category": "13_Japanese",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "14_Daily_Plus/Box Idle.fbx",
-    "name": "Box Idle",
-    "zh": "抱着箱子站着",
-    "category": "14_Daily_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "14_Daily_Plus/Leaning On Wall.fbx",
-    "name": "Leaning On Wall",
-    "zh": "靠墙站",
-    "category": "14_Daily_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "14_Daily_Plus/Neck Stretching.fbx",
-    "name": "Neck Stretching",
-    "zh": "活动脖子",
-    "category": "14_Daily_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "14_Daily_Plus/Putting Down.fbx",
-    "name": "Putting Down",
-    "zh": "放下东西",
-    "category": "14_Daily_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "14_Daily_Plus/Sitting Drinking.fbx",
-    "name": "Sitting Drinking",
-    "zh": "坐着喝饮料",
-    "category": "14_Daily_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "14_Daily_Plus/Waving - Both Hands.fbx",
-    "name": "Waving - Both Hands",
-    "zh": "双手挥手",
-    "category": "14_Daily_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-{
-    "file": "15_NPC_Idle/Idle - Female.fbx",
-    "name": "Idle - Female",
-    "zh": "女生待机",
-    "category": "15_NPC_Idle",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "15_NPC_Idle/Idle - Standing Short.fbx",
-    "name": "Idle - Standing Short",
-    "zh": "普通待机（短）",
-    "category": "15_NPC_Idle",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "15_NPC_Idle/Idle - Weight Shift.fbx",
-    "name": "Idle - Weight Shift",
-    "zh": "重心换脚待机",
-    "category": "15_NPC_Idle",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "15_NPC_Idle/Idle Looking Around 1.fbx",
-    "name": "Idle Looking Around 1",
-    "zh": "四处张望待机 1",
-    "category": "15_NPC_Idle",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "15_NPC_Idle/Idle Looking Around 2.fbx",
-    "name": "Idle Looking Around 2",
-    "zh": "四处张望待机 2",
-    "category": "15_NPC_Idle",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "15_NPC_Idle/Look Over Shoulder - Nervous.fbx",
-    "name": "Look Over Shoulder - Nervous",
-    "zh": "紧张地回头一瞥",
-    "category": "15_NPC_Idle",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "15_NPC_Idle/Looking Behind.fbx",
-    "name": "Looking Behind",
-    "zh": "回头看身后",
-    "category": "15_NPC_Idle",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "15_NPC_Idle/Looking Far - Shading Eyes.fbx",
-    "name": "Looking Far - Shading Eyes",
-    "zh": "手搭凉棚远眺（看海）",
-    "category": "15_NPC_Idle",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "15_NPC_Idle/Old Man Idle.fbx",
-    "name": "Old Man Idle",
-    "zh": "老人待机",
-    "category": "15_NPC_Idle",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "15_NPC_Idle/Weight Shift Side To Side.fbx",
-    "name": "Weight Shift Side To Side",
-    "zh": "左右晃身待机",
-    "category": "15_NPC_Idle",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "16_Sitting/Sitting Clap.fbx",
-    "name": "Sitting Clap",
-    "zh": "坐着鼓掌（敷衍）",
-    "category": "16_Sitting",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "16_Sitting/Sitting Disapproval.fbx",
-    "name": "Sitting Disapproval",
-    "zh": "坐着摇手指不赞同",
-    "category": "16_Sitting",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "16_Sitting/Sitting Fidgeting Feet.fbx",
-    "name": "Sitting Fidgeting Feet",
-    "zh": "坐着晃脚",
-    "category": "16_Sitting",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "16_Sitting/Sitting Hands On Thighs.fbx",
-    "name": "Sitting Hands On Thighs",
-    "zh": "端坐（手放腿上）",
-    "category": "16_Sitting",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "16_Sitting/Sitting Impatiently Waiting.fbx",
-    "name": "Sitting Impatiently Waiting",
-    "zh": "坐着不耐烦地等",
-    "category": "16_Sitting",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "16_Sitting/Sitting On Floor.fbx",
-    "name": "Sitting On Floor",
-    "zh": "坐在地上",
-    "category": "16_Sitting",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "16_Sitting/Sitting Reclined On Floor.fbx",
-    "name": "Sitting Reclined On Floor",
-    "zh": "后仰坐在地上",
-    "category": "16_Sitting",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "16_Sitting/Sitting Rubbing Arm.fbx",
-    "name": "Sitting Rubbing Arm",
-    "zh": "坐着搓手臂（冷/不安）",
-    "category": "16_Sitting",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "16_Sitting/Sitting Thumbs Up.fbx",
-    "name": "Sitting Thumbs Up",
-    "zh": "坐着竖大拇指",
-    "category": "16_Sitting",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "16_Sitting/Waking Up While Sitting.fbx",
-    "name": "Waking Up While Sitting",
-    "zh": "坐着打瞌睡后醒来",
-    "category": "16_Sitting",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "17_Interaction/Holding Object Idle.fbx",
-    "name": "Holding Object Idle",
-    "zh": "手里拿着东西站着",
-    "category": "17_Interaction",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "17_Interaction/Holding Object Walk.fbx",
-    "name": "Holding Object Walk",
-    "zh": "手里拿着东西走",
-    "category": "17_Interaction",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "17_Interaction/Patting On The Back.fbx",
-    "name": "Patting On The Back",
-    "zh": "拍拍对方的背",
-    "category": "17_Interaction",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "17_Interaction/Shaking Hands - Female Side.fbx",
-    "name": "Shaking Hands - Female Side",
-    "zh": "握手（女方）",
-    "category": "17_Interaction",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "17_Interaction/Shaking Hands - Male Side.fbx",
-    "name": "Shaking Hands - Male Side",
-    "zh": "握手（男方）",
-    "category": "17_Interaction",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "17_Interaction/Taking Item.fbx",
-    "name": "Taking Item",
-    "zh": "接过东西端详",
-    "category": "17_Interaction",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Being Cocky.fbx",
-    "name": "Being Cocky",
-    "zh": "得意",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Covering Face In Shame.fbx",
-    "name": "Covering Face In Shame",
-    "zh": "捂脸",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Defeated.fbx",
-    "name": "Defeated",
-    "zh": "泄气、懊恼",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Dismissing Gesture.fbx",
-    "name": "Dismissing Gesture",
-    "zh": "不屑地摆手",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Dizzy.fbx",
-    "name": "Dizzy",
-    "zh": "头晕",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Rejected.fbx",
-    "name": "Rejected",
-    "zh": "被拒绝",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Scared Jump.fbx",
-    "name": "Scared Jump",
-    "zh": "被吓一跳（从座位弹起）",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Shaking It Off.fbx",
-    "name": "Shaking It Off",
-    "zh": "甩甩身子松口气",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Stomping Foot.fbx",
-    "name": "Stomping Foot",
-    "zh": "跺脚撒气",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Terrified.fbx",
-    "name": "Terrified",
-    "zh": "吓坏了",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Thumbs Up.fbx",
-    "name": "Thumbs Up",
-    "zh": "竖大拇指",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "18_Emotion_Plus/Whatever Gesture.fbx",
-    "name": "Whatever Gesture",
-    "zh": "\"随便啦\"",
-    "category": "18_Emotion_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Crouching Idle.fbx",
-    "name": "Crouching Idle",
-    "zh": "蹲着待机",
-    "category": "19_Story",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Hiding.fbx",
-    "name": "Hiding",
-    "zh": "蹲下躲藏",
-    "category": "19_Story",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Injured Walk.fbx",
-    "name": "Injured Walk",
-    "zh": "受伤走路",
-    "category": "19_Story",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Jogging Stumble.fbx",
-    "name": "Jogging Stumble",
-    "zh": "跑着踉跄一下",
-    "category": "19_Story",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Run Look Back.fbx",
-    "name": "Run Look Back",
-    "zh": "跑着回头看",
-    "category": "19_Story",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Run Looking Behind.fbx",
-    "name": "Run Looking Behind",
-    "zh": "边跑边回头",
-    "category": "19_Story",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Running Tired To Dizzy.fbx",
-    "name": "Running Tired To Dizzy",
-    "zh": "跑累到头晕",
-    "category": "19_Story",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Scared Goofy Run.fbx",
-    "name": "Scared Goofy Run",
-    "zh": "女生慌张乱跑（搞笑）",
-    "category": "19_Story",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Slip And Fall Backwards.fbx",
-    "name": "Slip And Fall Backwards",
-    "zh": "滑倒向后摔",
-    "category": "19_Story",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Tripping.fbx",
-    "name": "Tripping",
-    "zh": "走路绊倒",
-    "category": "19_Story",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Vault Over Box.fbx",
-    "name": "Vault Over Box",
-    "zh": "翻过箱子躲起来",
-    "category": "19_Story",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "19_Story/Wiping Sweat.fbx",
-    "name": "Wiping Sweat",
-    "zh": "擦汗（夏天）",
-    "category": "19_Story",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "20_Movement_Plus/Box Walk Arc.fbx",
-    "name": "Box Walk Arc",
-    "zh": "抱箱子走（向左弧线）",
-    "category": "20_Movement_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "20_Movement_Plus/Female Walk Turn 180 Wide.fbx",
-    "name": "Female Walk Turn 180 Wide",
-    "zh": "女生走着大弧度掉头",
-    "category": "20_Movement_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "20_Movement_Plus/Old Man Walk.fbx",
-    "name": "Old Man Walk",
-    "zh": "老人走路",
-    "category": "20_Movement_Plus",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "20_Movement_Plus/Run Up Stairs.fbx",
-    "name": "Run Up Stairs",
-    "zh": "跑上楼梯",
-    "category": "20_Movement_Plus",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "20_Movement_Plus/Step Up And Jump Over.fbx",
-    "name": "Step Up And Jump Over",
-    "zh": "踏上去跨过障碍",
-    "category": "20_Movement_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "20_Movement_Plus/Texting And Walking - Female.fbx",
-    "name": "Texting And Walking - Female",
-    "zh": "女生边走边看手机",
-    "category": "20_Movement_Plus",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "20_Movement_Plus/Walk Down Stairs.fbx",
-    "name": "Walk Down Stairs",
-    "zh": "下楼梯",
-    "category": "20_Movement_Plus",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "20_Movement_Plus/Walk Up Stairs.fbx",
-    "name": "Walk Up Stairs",
-    "zh": "上楼梯",
-    "category": "20_Movement_Plus",
-    "inPlace": true,
-    "withSkin": false
-  },
-  {
-    "file": "20_Movement_Plus/Walking Phone Call - Female.fbx",
-    "name": "Walking Phone Call - Female",
-    "zh": "女生边走边接电话",
-    "category": "20_Movement_Plus",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "21_Sport_Dance/Jumping Jacks.fbx",
-    "name": "Jumping Jacks",
-    "zh": "开合跳（早操）",
-    "category": "21_Sport_Dance",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "21_Sport_Dance/Salsa Dancing - Female.fbx",
-    "name": "Salsa Dancing - Female",
-    "zh": "萨尔萨（女）",
-    "category": "21_Sport_Dance",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "21_Sport_Dance/Soccer Juggling Header.fbx",
-    "name": "Soccer Juggling Header",
-    "zh": "颠球（头）",
-    "category": "21_Sport_Dance",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "21_Sport_Dance/Soccer Juggling Kick.fbx",
-    "name": "Soccer Juggling Kick",
-    "zh": "颠球（脚）",
-    "category": "21_Sport_Dance",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "21_Sport_Dance/Soccer Pass.fbx",
-    "name": "Soccer Pass",
-    "zh": "踢球传球",
-    "category": "21_Sport_Dance",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "21_Sport_Dance/Swing Dancing.fbx",
-    "name": "Swing Dancing",
-    "zh": "摇摆舞",
-    "category": "21_Sport_Dance",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "22_Work_Scenery/Bartending.fbx",
-    "name": "Bartending",
-    "zh": "倒饮料递给客人（咖啡店/店员）",
-    "category": "22_Work_Scenery",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "22_Work_Scenery/Drinking Fountain.fbx",
-    "name": "Drinking Fountain",
-    "zh": "在饮水台喝水",
-    "category": "22_Work_Scenery",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "22_Work_Scenery/Kneeling Inspecting.fbx",
-    "name": "Kneeling Inspecting",
-    "zh": "蹲下检查东西",
-    "category": "22_Work_Scenery",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "22_Work_Scenery/Lying On Back Idle.fbx",
-    "name": "Lying On Back Idle",
-    "zh": "仰躺着（看天空）",
-    "category": "22_Work_Scenery",
-    "inPlace": false,
-    "withSkin": false
-  },
-  {
-    "file": "22_Work_Scenery/Writing Seated.fbx",
-    "name": "Writing Seated",
-    "zh": "坐着写字",
-    "category": "22_Work_Scenery",
-    "inPlace": false,
-    "withSkin": false
-  }
+    {
+        "file":  "01_Idle/Breathing Idle.fbx",
+        "name":  "Breathing Idle",
+        "zh":  "呼吸待机（带X Bot模型，可作参考骨骼）",
+        "category":  "01_Idle",
+        "inPlace":  false,
+        "withSkin":  true
+    },
+    {
+        "file":  "01_Idle/Happy Idle.fbx",
+        "name":  "Happy Idle",
+        "zh":  "开心待机",
+        "category":  "01_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "01_Idle/Sad Idle.fbx",
+        "name":  "Sad Idle",
+        "zh":  "难过待机",
+        "category":  "01_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "01_Idle/Looking Around.fbx",
+        "name":  "Looking Around",
+        "zh":  "东张西望",
+        "category":  "01_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "01_Idle/Bored.fbx",
+        "name":  "Bored",
+        "zh":  "无聊",
+        "category":  "01_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "01_Idle/Yawn.fbx",
+        "name":  "Yawn",
+        "zh":  "打哈欠",
+        "category":  "01_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Walking.fbx",
+        "name":  "Walking",
+        "zh":  "走路",
+        "category":  "02_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Running.fbx",
+        "name":  "Running",
+        "zh":  "跑步",
+        "category":  "02_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Fast Run.fbx",
+        "name":  "Fast Run",
+        "zh":  "快跑",
+        "category":  "02_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Walking Backwards.fbx",
+        "name":  "Walking Backwards",
+        "zh":  "后退走",
+        "category":  "02_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Left Strafe Walking.fbx",
+        "name":  "Left Strafe Walking",
+        "zh":  "向左侧移",
+        "category":  "02_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Right Strafe Walking.fbx",
+        "name":  "Right Strafe Walking",
+        "zh":  "向右侧移",
+        "category":  "02_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Crouched Walking.fbx",
+        "name":  "Crouched Walking",
+        "zh":  "蹲走",
+        "category":  "02_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Jogging.fbx",
+        "name":  "Jogging",
+        "zh":  "慢跑",
+        "category":  "02_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Sneak Walk.fbx",
+        "name":  "Sneak Walk",
+        "zh":  "潜行",
+        "category":  "02_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Running Backward.fbx",
+        "name":  "Running Backward",
+        "zh":  "后退跑",
+        "category":  "02_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Left Turn.fbx",
+        "name":  "Left Turn",
+        "zh":  "左转身",
+        "category":  "02_Locomotion",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "02_Locomotion/Right Turn.fbx",
+        "name":  "Right Turn",
+        "zh":  "右转身",
+        "category":  "02_Locomotion",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "03_Jump_Climb/Jump.fbx",
+        "name":  "Jump",
+        "zh":  "原地跳",
+        "category":  "03_Jump_Climb",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "03_Jump_Climb/Jumping.fbx",
+        "name":  "Jumping",
+        "zh":  "跳跃",
+        "category":  "03_Jump_Climb",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "03_Jump_Climb/Falling Idle.fbx",
+        "name":  "Falling Idle",
+        "zh":  "下落中",
+        "category":  "03_Jump_Climb",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "03_Jump_Climb/Falling To Landing.fbx",
+        "name":  "Falling To Landing",
+        "zh":  "下落着地",
+        "category":  "03_Jump_Climb",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "03_Jump_Climb/Running Jump.fbx",
+        "name":  "Running Jump",
+        "zh":  "助跑跳",
+        "category":  "03_Jump_Climb",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "03_Jump_Climb/Sprinting Forward Roll.fbx",
+        "name":  "Sprinting Forward Roll",
+        "zh":  "前滚翻",
+        "category":  "03_Jump_Climb",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "03_Jump_Climb/Climbing Ladder.fbx",
+        "name":  "Climbing Ladder",
+        "zh":  "爬梯子",
+        "category":  "03_Jump_Climb",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "03_Jump_Climb/Climbing.fbx",
+        "name":  "Climbing",
+        "zh":  "攀爬墙壁",
+        "category":  "03_Jump_Climb",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "03_Jump_Climb/Braced Hang.fbx",
+        "name":  "Braced Hang",
+        "zh":  "挂在边缘",
+        "category":  "03_Jump_Climb",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "03_Jump_Climb/Jumping Down.fbx",
+        "name":  "Jumping Down",
+        "zh":  "往下跳",
+        "category":  "03_Jump_Climb",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Punching.fbx",
+        "name":  "Punching",
+        "zh":  "出拳",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Mma Kick.fbx",
+        "name":  "Mma Kick",
+        "zh":  "踢腿",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Sword And Shield Slash.fbx",
+        "name":  "Sword And Shield Slash",
+        "zh":  "剑盾挥砍",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Great Sword Slash.fbx",
+        "name":  "Great Sword Slash",
+        "zh":  "大剑挥砍",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Standing 1H Magic Attack 01.fbx",
+        "name":  "Standing 1H Magic Attack 01",
+        "zh":  "单手施法",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Standing Draw Arrow.fbx",
+        "name":  "Standing Draw Arrow",
+        "zh":  "拉弓射箭",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Block.fbx",
+        "name":  "Block",
+        "zh":  "格挡",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Dodging.fbx",
+        "name":  "Dodging",
+        "zh":  "闪避",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Hit Reaction.fbx",
+        "name":  "Hit Reaction",
+        "zh":  "受击",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Head Hit.fbx",
+        "name":  "Head Hit",
+        "zh":  "头部受击",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Falling Back Death.fbx",
+        "name":  "Falling Back Death",
+        "zh":  "向后倒地死亡",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Dying.fbx",
+        "name":  "Dying",
+        "zh":  "死亡",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Getting Up.fbx",
+        "name":  "Getting Up",
+        "zh":  "从地上起身",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "04_Combat/Knocked Down.fbx",
+        "name":  "Knocked Down",
+        "zh":  "被击倒",
+        "category":  "04_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Opening.fbx",
+        "name":  "Opening",
+        "zh":  "开门/开东西",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Picking Up.fbx",
+        "name":  "Picking Up",
+        "zh":  "捡起物品",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Button Pushing.fbx",
+        "name":  "Button Pushing",
+        "zh":  "按按钮",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Pushing.fbx",
+        "name":  "Pushing",
+        "zh":  "推",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Pull Heavy Object.fbx",
+        "name":  "Pull Heavy Object",
+        "zh":  "拖拽重物",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Pulling Lever.fbx",
+        "name":  "Pulling Lever",
+        "zh":  "拉拉杆",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Stand To Sit.fbx",
+        "name":  "Stand To Sit",
+        "zh":  "坐下",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Sit To Stand.fbx",
+        "name":  "Sit To Stand",
+        "zh":  "站起",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Sitting Idle.fbx",
+        "name":  "Sitting Idle",
+        "zh":  "坐着待机",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Laying Idle.fbx",
+        "name":  "Laying Idle",
+        "zh":  "躺着待机",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Laying Sleeping.fbx",
+        "name":  "Laying Sleeping",
+        "zh":  "躺着睡觉",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "05_Interact/Sleeping Idle.fbx",
+        "name":  "Sleeping Idle",
+        "zh":  "睡觉",
+        "category":  "05_Interact",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Waving.fbx",
+        "name":  "Waving",
+        "zh":  "挥手",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Head Nod Yes.fbx",
+        "name":  "Head Nod Yes",
+        "zh":  "点头",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Shaking Head No.fbx",
+        "name":  "Shaking Head No",
+        "zh":  "摇头",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Clapping.fbx",
+        "name":  "Clapping",
+        "zh":  "鼓掌",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Cheering.fbx",
+        "name":  "Cheering",
+        "zh":  "欢呼",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Crying.fbx",
+        "name":  "Crying",
+        "zh":  "哭",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Angry.fbx",
+        "name":  "Angry",
+        "zh":  "生气",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Thinking.fbx",
+        "name":  "Thinking",
+        "zh":  "思考",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Talking.fbx",
+        "name":  "Talking",
+        "zh":  "说话手势",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Shrugging.fbx",
+        "name":  "Shrugging",
+        "zh":  "耸肩",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Bashful.fbx",
+        "name":  "Bashful",
+        "zh":  "害羞",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Excited.fbx",
+        "name":  "Excited",
+        "zh":  "兴奋",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Victory.fbx",
+        "name":  "Victory",
+        "zh":  "胜利",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Salute.fbx",
+        "name":  "Salute",
+        "zh":  "敬礼",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Pointing.fbx",
+        "name":  "Pointing",
+        "zh":  "指向",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Laughing.fbx",
+        "name":  "Laughing",
+        "zh":  "大笑",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Blow A Kiss.fbx",
+        "name":  "Blow A Kiss",
+        "zh":  "飞吻",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "06_Emote/Surprised.fbx",
+        "name":  "Surprised",
+        "zh":  "惊讶",
+        "category":  "06_Emote",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "07_Dance/Hip Hop Dancing.fbx",
+        "name":  "Hip Hop Dancing",
+        "zh":  "嘻哈舞",
+        "category":  "07_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "07_Dance/Samba Dancing.fbx",
+        "name":  "Samba Dancing",
+        "zh":  "桑巴舞",
+        "category":  "07_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "07_Dance/Silly Dancing.fbx",
+        "name":  "Silly Dancing",
+        "zh":  "搞怪舞",
+        "category":  "07_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "08_Daily/Drinking.fbx",
+        "name":  "Drinking",
+        "zh":  "喝东西",
+        "category":  "08_Daily",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "08_Daily/Talking On Phone.fbx",
+        "name":  "Talking On Phone",
+        "zh":  "打电话",
+        "category":  "08_Daily",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "08_Daily/Texting While Standing.fbx",
+        "name":  "Texting While Standing",
+        "zh":  "站着看手机/打字",
+        "category":  "08_Daily",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "08_Daily/Arm Stretching.fbx",
+        "name":  "Arm Stretching",
+        "zh":  "伸懒腰",
+        "category":  "08_Daily",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "08_Daily/Typing.fbx",
+        "name":  "Typing",
+        "zh":  "打字（坐姿）",
+        "category":  "08_Daily",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "09_Female_Locomotion/Female Idle To Walk.fbx",
+        "name":  "Female Idle To Walk",
+        "zh":  "女生从站立到起步",
+        "category":  "09_Female_Locomotion",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "09_Female_Locomotion/Female Standing Pose - Arms Down.fbx",
+        "name":  "Female Standing Pose - Arms Down",
+        "zh":  "女生站姿（手自然下垂）",
+        "category":  "09_Female_Locomotion",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "09_Female_Locomotion/Female Standing Pose - Hands On Hips.fbx",
+        "name":  "Female Standing Pose - Hands On Hips",
+        "zh":  "女生站姿（叉腰回头看）",
+        "category":  "09_Female_Locomotion",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "09_Female_Locomotion/Female Standing Pose - Legs Crossed.fbx",
+        "name":  "Female Standing Pose - Legs Crossed",
+        "zh":  "女生站姿（交叉腿单手叉腰）",
+        "category":  "09_Female_Locomotion",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "09_Female_Locomotion/Female Start Walking.fbx",
+        "name":  "Female Start Walking",
+        "zh":  "女生起步",
+        "category":  "09_Female_Locomotion",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "09_Female_Locomotion/Female Stop Walking.fbx",
+        "name":  "Female Stop Walking",
+        "zh":  "女生停下",
+        "category":  "09_Female_Locomotion",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "09_Female_Locomotion/Female Walk.fbx",
+        "name":  "Female Walk",
+        "zh":  "女生走路",
+        "category":  "09_Female_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "09_Female_Locomotion/Happy Walk Backward.fbx",
+        "name":  "Happy Walk Backward",
+        "zh":  "开心地后退",
+        "category":  "09_Female_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "09_Female_Locomotion/Happy Walk.fbx",
+        "name":  "Happy Walk",
+        "zh":  "开心地走",
+        "category":  "09_Female_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "09_Female_Locomotion/Sad Walk.fbx",
+        "name":  "Sad Walk",
+        "zh":  "低落地走",
+        "category":  "09_Female_Locomotion",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "10_Transitions/Kneeling Down.fbx",
+        "name":  "Kneeling Down",
+        "zh":  "站着跪下",
+        "category":  "10_Transitions",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "10_Transitions/Run To Stop.fbx",
+        "name":  "Run To Stop",
+        "zh":  "跑步急停",
+        "category":  "10_Transitions",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "10_Transitions/Stand Up - From Back.fbx",
+        "name":  "Stand Up - From Back",
+        "zh":  "仰躺起身",
+        "category":  "10_Transitions",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "10_Transitions/Stand Up - From Seated.fbx",
+        "name":  "Stand Up - From Seated",
+        "zh":  "从坐姿站起",
+        "category":  "10_Transitions",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "10_Transitions/Stand Up - From Stomach.fbx",
+        "name":  "Stand Up - From Stomach",
+        "zh":  "趴着起身",
+        "category":  "10_Transitions",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "10_Transitions/Walking Left Turn.fbx",
+        "name":  "Walking Left Turn",
+        "zh":  "边走边左转（镜像即右转）",
+        "category":  "10_Transitions",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "10_Transitions/Walking Turn 180.fbx",
+        "name":  "Walking Turn 180",
+        "zh":  "边走边转身180度",
+        "category":  "10_Transitions",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "11_Seaside/Fishing Cast.fbx",
+        "name":  "Fishing Cast",
+        "zh":  "钓鱼抛竿收线",
+        "category":  "11_Seaside",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "11_Seaside/Fishing Idle.fbx",
+        "name":  "Fishing Idle",
+        "zh":  "钓鱼等待",
+        "category":  "11_Seaside",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "11_Seaside/Frisbee Throw.fbx",
+        "name":  "Frisbee Throw",
+        "zh":  "扔飞盘",
+        "category":  "11_Seaside",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "11_Seaside/Lying Down.fbx",
+        "name":  "Lying Down",
+        "zh":  "躺下",
+        "category":  "11_Seaside",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "11_Seaside/Swimming To Edge.fbx",
+        "name":  "Swimming To Edge",
+        "zh":  "游到岸边",
+        "category":  "11_Seaside",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "11_Seaside/Swimming.fbx",
+        "name":  "Swimming",
+        "zh":  "游泳",
+        "category":  "11_Seaside",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "11_Seaside/Throw.fbx",
+        "name":  "Throw",
+        "zh":  "扔东西",
+        "category":  "11_Seaside",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "11_Seaside/Treading Water.fbx",
+        "name":  "Treading Water",
+        "zh":  "水中漂浮/踩水",
+        "category":  "11_Seaside",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Acknowledging.fbx",
+        "name":  "Acknowledging",
+        "zh":  "表示知道了",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Agreeing.fbx",
+        "name":  "Agreeing",
+        "zh":  "附和点头",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Annoyed Head Shake.fbx",
+        "name":  "Annoyed Head Shake",
+        "zh":  "不耐烦摇头",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Beckoning.fbx",
+        "name":  "Beckoning",
+        "zh":  "坐着招手叫人过来",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Cheering While Sitting.fbx",
+        "name":  "Cheering While Sitting",
+        "zh":  "坐着欢呼",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Disappointed.fbx",
+        "name":  "Disappointed",
+        "zh":  "失望",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Hand Raising.fbx",
+        "name":  "Hand Raising",
+        "zh":  "举手",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Look Away Gesture.fbx",
+        "name":  "Look Away Gesture",
+        "zh":  "移开视线",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Nervously Look Around.fbx",
+        "name":  "Nervously Look Around",
+        "zh":  "紧张地四处看",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Relieved Sigh.fbx",
+        "name":  "Relieved Sigh",
+        "zh":  "松一口气",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Sitting Laughing.fbx",
+        "name":  "Sitting Laughing",
+        "zh":  "坐着笑",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Sitting Talking.fbx",
+        "name":  "Sitting Talking",
+        "zh":  "坐着聊天",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Talking - Funny.fbx",
+        "name":  "Talking - Funny",
+        "zh":  "边说边觉得好笑",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "12_Dialogue/Thankful.fbx",
+        "name":  "Thankful",
+        "zh":  "道谢",
+        "category":  "12_Dialogue",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "13_Japanese/Kneeling Idle.fbx",
+        "name":  "Kneeling Idle",
+        "zh":  "跪着待机",
+        "category":  "13_Japanese",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "13_Japanese/Praying.fbx",
+        "name":  "Praying",
+        "zh":  "站着祈祷（神社参拜）",
+        "category":  "13_Japanese",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "13_Japanese/Quick Formal Bow.fbx",
+        "name":  "Quick Formal Bow",
+        "zh":  "正式鞠躬",
+        "category":  "13_Japanese",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "13_Japanese/Quick Informal Bow.fbx",
+        "name":  "Quick Informal Bow",
+        "zh":  "随意点头鞠躬",
+        "category":  "13_Japanese",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "13_Japanese/Standing Greeting.fbx",
+        "name":  "Standing Greeting",
+        "zh":  "站着打招呼",
+        "category":  "13_Japanese",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "14_Daily_Plus/Box Idle.fbx",
+        "name":  "Box Idle",
+        "zh":  "抱着箱子站着",
+        "category":  "14_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "14_Daily_Plus/Leaning On Wall.fbx",
+        "name":  "Leaning On Wall",
+        "zh":  "靠墙站",
+        "category":  "14_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "14_Daily_Plus/Neck Stretching.fbx",
+        "name":  "Neck Stretching",
+        "zh":  "活动脖子",
+        "category":  "14_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "14_Daily_Plus/Putting Down.fbx",
+        "name":  "Putting Down",
+        "zh":  "放下东西",
+        "category":  "14_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "14_Daily_Plus/Sitting Drinking.fbx",
+        "name":  "Sitting Drinking",
+        "zh":  "坐着喝饮料",
+        "category":  "14_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "14_Daily_Plus/Waving - Both Hands.fbx",
+        "name":  "Waving - Both Hands",
+        "zh":  "双手挥手",
+        "category":  "14_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "15_NPC_Idle/Idle - Female.fbx",
+        "name":  "Idle - Female",
+        "zh":  "女生待机",
+        "category":  "15_NPC_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "15_NPC_Idle/Idle - Standing Short.fbx",
+        "name":  "Idle - Standing Short",
+        "zh":  "普通待机（短）",
+        "category":  "15_NPC_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "15_NPC_Idle/Idle - Weight Shift.fbx",
+        "name":  "Idle - Weight Shift",
+        "zh":  "重心换脚待机",
+        "category":  "15_NPC_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "15_NPC_Idle/Idle Looking Around 1.fbx",
+        "name":  "Idle Looking Around 1",
+        "zh":  "四处张望待机 1",
+        "category":  "15_NPC_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "15_NPC_Idle/Idle Looking Around 2.fbx",
+        "name":  "Idle Looking Around 2",
+        "zh":  "四处张望待机 2",
+        "category":  "15_NPC_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "15_NPC_Idle/Look Over Shoulder - Nervous.fbx",
+        "name":  "Look Over Shoulder - Nervous",
+        "zh":  "紧张地回头一瞥",
+        "category":  "15_NPC_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "15_NPC_Idle/Looking Behind.fbx",
+        "name":  "Looking Behind",
+        "zh":  "回头看身后",
+        "category":  "15_NPC_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "15_NPC_Idle/Looking Far - Shading Eyes.fbx",
+        "name":  "Looking Far - Shading Eyes",
+        "zh":  "手搭凉棚远眺（看海）",
+        "category":  "15_NPC_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "15_NPC_Idle/Old Man Idle.fbx",
+        "name":  "Old Man Idle",
+        "zh":  "老人待机",
+        "category":  "15_NPC_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "15_NPC_Idle/Weight Shift Side To Side.fbx",
+        "name":  "Weight Shift Side To Side",
+        "zh":  "左右晃身待机",
+        "category":  "15_NPC_Idle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "16_Sitting/Sitting Clap.fbx",
+        "name":  "Sitting Clap",
+        "zh":  "坐着鼓掌（敷衍）",
+        "category":  "16_Sitting",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "16_Sitting/Sitting Disapproval.fbx",
+        "name":  "Sitting Disapproval",
+        "zh":  "坐着摇手指不赞同",
+        "category":  "16_Sitting",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "16_Sitting/Sitting Fidgeting Feet.fbx",
+        "name":  "Sitting Fidgeting Feet",
+        "zh":  "坐着晃脚",
+        "category":  "16_Sitting",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "16_Sitting/Sitting Hands On Thighs.fbx",
+        "name":  "Sitting Hands On Thighs",
+        "zh":  "端坐（手放腿上）",
+        "category":  "16_Sitting",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "16_Sitting/Sitting Impatiently Waiting.fbx",
+        "name":  "Sitting Impatiently Waiting",
+        "zh":  "坐着不耐烦地等",
+        "category":  "16_Sitting",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "16_Sitting/Sitting On Floor.fbx",
+        "name":  "Sitting On Floor",
+        "zh":  "坐在地上",
+        "category":  "16_Sitting",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "16_Sitting/Sitting Reclined On Floor.fbx",
+        "name":  "Sitting Reclined On Floor",
+        "zh":  "后仰坐在地上",
+        "category":  "16_Sitting",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "16_Sitting/Sitting Rubbing Arm.fbx",
+        "name":  "Sitting Rubbing Arm",
+        "zh":  "坐着搓手臂（冷/不安）",
+        "category":  "16_Sitting",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "16_Sitting/Sitting Thumbs Up.fbx",
+        "name":  "Sitting Thumbs Up",
+        "zh":  "坐着竖大拇指",
+        "category":  "16_Sitting",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "16_Sitting/Waking Up While Sitting.fbx",
+        "name":  "Waking Up While Sitting",
+        "zh":  "坐着打瞌睡后醒来",
+        "category":  "16_Sitting",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "17_Interaction/Holding Object Idle.fbx",
+        "name":  "Holding Object Idle",
+        "zh":  "手里拿着东西站着",
+        "category":  "17_Interaction",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "17_Interaction/Holding Object Walk.fbx",
+        "name":  "Holding Object Walk",
+        "zh":  "手里拿着东西走",
+        "category":  "17_Interaction",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "17_Interaction/Patting On The Back.fbx",
+        "name":  "Patting On The Back",
+        "zh":  "拍拍对方的背",
+        "category":  "17_Interaction",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "17_Interaction/Shaking Hands - Female Side.fbx",
+        "name":  "Shaking Hands - Female Side",
+        "zh":  "握手（女方）",
+        "category":  "17_Interaction",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "17_Interaction/Shaking Hands - Male Side.fbx",
+        "name":  "Shaking Hands - Male Side",
+        "zh":  "握手（男方）",
+        "category":  "17_Interaction",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "17_Interaction/Taking Item.fbx",
+        "name":  "Taking Item",
+        "zh":  "接过东西端详",
+        "category":  "17_Interaction",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Being Cocky.fbx",
+        "name":  "Being Cocky",
+        "zh":  "得意",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Covering Face In Shame.fbx",
+        "name":  "Covering Face In Shame",
+        "zh":  "捂脸",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Defeated.fbx",
+        "name":  "Defeated",
+        "zh":  "泄气、懊恼",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Dismissing Gesture.fbx",
+        "name":  "Dismissing Gesture",
+        "zh":  "不屑地摆手",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Dizzy.fbx",
+        "name":  "Dizzy",
+        "zh":  "头晕",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Rejected.fbx",
+        "name":  "Rejected",
+        "zh":  "被拒绝",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Scared Jump.fbx",
+        "name":  "Scared Jump",
+        "zh":  "被吓一跳（从座位弹起）",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Shaking It Off.fbx",
+        "name":  "Shaking It Off",
+        "zh":  "甩甩身子松口气",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Stomping Foot.fbx",
+        "name":  "Stomping Foot",
+        "zh":  "跺脚撒气",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Terrified.fbx",
+        "name":  "Terrified",
+        "zh":  "吓坏了",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Thumbs Up.fbx",
+        "name":  "Thumbs Up",
+        "zh":  "竖大拇指",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "18_Emotion_Plus/Whatever Gesture.fbx",
+        "name":  "Whatever Gesture",
+        "zh":  "\"随便啦\"",
+        "category":  "18_Emotion_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Crouching Idle.fbx",
+        "name":  "Crouching Idle",
+        "zh":  "蹲着待机",
+        "category":  "19_Story",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Hiding.fbx",
+        "name":  "Hiding",
+        "zh":  "蹲下躲藏",
+        "category":  "19_Story",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Injured Walk.fbx",
+        "name":  "Injured Walk",
+        "zh":  "受伤走路",
+        "category":  "19_Story",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Jogging Stumble.fbx",
+        "name":  "Jogging Stumble",
+        "zh":  "跑着踉跄一下",
+        "category":  "19_Story",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Run Look Back.fbx",
+        "name":  "Run Look Back",
+        "zh":  "跑着回头看",
+        "category":  "19_Story",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Run Looking Behind.fbx",
+        "name":  "Run Looking Behind",
+        "zh":  "边跑边回头",
+        "category":  "19_Story",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Running Tired To Dizzy.fbx",
+        "name":  "Running Tired To Dizzy",
+        "zh":  "跑累到头晕",
+        "category":  "19_Story",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Scared Goofy Run.fbx",
+        "name":  "Scared Goofy Run",
+        "zh":  "女生慌张乱跑（搞笑）",
+        "category":  "19_Story",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Slip And Fall Backwards.fbx",
+        "name":  "Slip And Fall Backwards",
+        "zh":  "滑倒向后摔",
+        "category":  "19_Story",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Tripping.fbx",
+        "name":  "Tripping",
+        "zh":  "走路绊倒",
+        "category":  "19_Story",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Vault Over Box.fbx",
+        "name":  "Vault Over Box",
+        "zh":  "翻过箱子躲起来",
+        "category":  "19_Story",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "19_Story/Wiping Sweat.fbx",
+        "name":  "Wiping Sweat",
+        "zh":  "擦汗（夏天）",
+        "category":  "19_Story",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "20_Movement_Plus/Box Walk Arc.fbx",
+        "name":  "Box Walk Arc",
+        "zh":  "抱箱子走（向左弧线）",
+        "category":  "20_Movement_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "20_Movement_Plus/Female Walk Turn 180 Wide.fbx",
+        "name":  "Female Walk Turn 180 Wide",
+        "zh":  "女生走着大弧度掉头",
+        "category":  "20_Movement_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "20_Movement_Plus/Old Man Walk.fbx",
+        "name":  "Old Man Walk",
+        "zh":  "老人走路",
+        "category":  "20_Movement_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "20_Movement_Plus/Run Up Stairs.fbx",
+        "name":  "Run Up Stairs",
+        "zh":  "跑上楼梯",
+        "category":  "20_Movement_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "20_Movement_Plus/Step Up And Jump Over.fbx",
+        "name":  "Step Up And Jump Over",
+        "zh":  "踏上去跨过障碍",
+        "category":  "20_Movement_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "20_Movement_Plus/Texting And Walking - Female.fbx",
+        "name":  "Texting And Walking - Female",
+        "zh":  "女生边走边看手机",
+        "category":  "20_Movement_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "20_Movement_Plus/Walk Down Stairs.fbx",
+        "name":  "Walk Down Stairs",
+        "zh":  "下楼梯",
+        "category":  "20_Movement_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "20_Movement_Plus/Walk Up Stairs.fbx",
+        "name":  "Walk Up Stairs",
+        "zh":  "上楼梯",
+        "category":  "20_Movement_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "20_Movement_Plus/Walking Phone Call - Female.fbx",
+        "name":  "Walking Phone Call - Female",
+        "zh":  "女生边走边接电话",
+        "category":  "20_Movement_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "21_Sport_Dance/Jumping Jacks.fbx",
+        "name":  "Jumping Jacks",
+        "zh":  "开合跳（早操）",
+        "category":  "21_Sport_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "21_Sport_Dance/Salsa Dancing - Female.fbx",
+        "name":  "Salsa Dancing - Female",
+        "zh":  "萨尔萨（女）",
+        "category":  "21_Sport_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "21_Sport_Dance/Soccer Juggling Header.fbx",
+        "name":  "Soccer Juggling Header",
+        "zh":  "颠球（头）",
+        "category":  "21_Sport_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "21_Sport_Dance/Soccer Juggling Kick.fbx",
+        "name":  "Soccer Juggling Kick",
+        "zh":  "颠球（脚）",
+        "category":  "21_Sport_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "21_Sport_Dance/Soccer Pass.fbx",
+        "name":  "Soccer Pass",
+        "zh":  "踢球传球",
+        "category":  "21_Sport_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "21_Sport_Dance/Swing Dancing.fbx",
+        "name":  "Swing Dancing",
+        "zh":  "摇摆舞",
+        "category":  "21_Sport_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "22_Work_Scenery/Bartending.fbx",
+        "name":  "Bartending",
+        "zh":  "倒饮料递给客人（咖啡店/店员）",
+        "category":  "22_Work_Scenery",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "22_Work_Scenery/Drinking Fountain.fbx",
+        "name":  "Drinking Fountain",
+        "zh":  "在饮水台喝水",
+        "category":  "22_Work_Scenery",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "22_Work_Scenery/Kneeling Inspecting.fbx",
+        "name":  "Kneeling Inspecting",
+        "zh":  "蹲下检查东西",
+        "category":  "22_Work_Scenery",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "22_Work_Scenery/Lying On Back Idle.fbx",
+        "name":  "Lying On Back Idle",
+        "zh":  "仰躺着（看天空）",
+        "category":  "22_Work_Scenery",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "22_Work_Scenery/Writing Seated.fbx",
+        "name":  "Writing Seated",
+        "zh":  "坐着写字",
+        "category":  "22_Work_Scenery",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Pistol Idle.fbx",
+        "name":  "Pistol Idle",
+        "zh":  "举枪站着待机",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Shooting.fbx",
+        "name":  "Shooting",
+        "zh":  "站着开枪（点射）",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Gunplay.fbx",
+        "name":  "Gunplay",
+        "zh":  "站着开枪（连射/战术射击）",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Pistol Run.fbx",
+        "name":  "Pistol Run",
+        "zh":  "持枪跑（原地）",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Pistol Walk.fbx",
+        "name":  "Pistol Walk",
+        "zh":  "持枪走（原地）",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Pistol Strafe Left.fbx",
+        "name":  "Pistol Strafe Left",
+        "zh":  "持枪向左侧移（原地）",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Pistol Strafe Right.fbx",
+        "name":  "Pistol Strafe Right",
+        "zh":  "持枪向右侧移（原地）",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Pistol Kneeling Idle.fbx",
+        "name":  "Pistol Kneeling Idle",
+        "zh":  "单膝跪着瞄准",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Running Slide.fbx",
+        "name":  "Running Slide",
+        "zh":  "跑动滑铲",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Stand To Cover.fbx",
+        "name":  "Stand To Cover",
+        "zh":  "躲进掩体",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Cover To Stand.fbx",
+        "name":  "Cover To Stand",
+        "zh":  "出掩体",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "23_Gunplay_Pistol/Cover Idle.fbx",
+        "name":  "Cover Idle",
+        "zh":  "掩体后待机",
+        "category":  "23_Gunplay_Pistol",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Rifle Aiming Idle.fbx",
+        "name":  "Rifle Aiming Idle",
+        "zh":  "长枪举枪瞄准",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Firing Rifle.fbx",
+        "name":  "Firing Rifle",
+        "zh":  "长枪开枪",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Rifle Run.fbx",
+        "name":  "Rifle Run",
+        "zh":  "长枪持枪跑（原地）",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Rifle Walk.fbx",
+        "name":  "Rifle Walk",
+        "zh":  "长枪持枪逼近（原地）",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Reloading.fbx",
+        "name":  "Reloading",
+        "zh":  "换弹",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Rifle Punch.fbx",
+        "name":  "Rifle Punch",
+        "zh":  "枪托砸/撞击",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Toss Grenade.fbx",
+        "name":  "Toss Grenade",
+        "zh":  "持枪投掷手雷",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Death From The Front.fbx",
+        "name":  "Death From The Front",
+        "zh":  "正面中枪倒地",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Death From Right.fbx",
+        "name":  "Death From Right",
+        "zh":  "右侧中枪倒地",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Death From Front Headshot.fbx",
+        "name":  "Death From Front Headshot",
+        "zh":  "正面爆头倒地",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Flying Back Death.fbx",
+        "name":  "Flying Back Death",
+        "zh":  "被打飞倒地",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Death From The Back.fbx",
+        "name":  "Death From The Back",
+        "zh":  "背后中枪倒地",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "24_Gunplay_Rifle/Shoulder Hit And Fall.fbx",
+        "name":  "Shoulder Hit And Fall",
+        "zh":  "肩部中弹倒地",
+        "category":  "24_Gunplay_Rifle",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Stand To Roll.fbx",
+        "name":  "Stand To Roll",
+        "zh":  "站立翻滚闪避",
+        "category":  "25_Action_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Stand To Crouch.fbx",
+        "name":  "Stand To Crouch",
+        "zh":  "站立到蹲下",
+        "category":  "25_Action_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Crouch To Stand.fbx",
+        "name":  "Crouch To Stand",
+        "zh":  "蹲下到站立",
+        "category":  "25_Action_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Injured Run.fbx",
+        "name":  "Injured Run",
+        "zh":  "受伤奔跑（原地）",
+        "category":  "25_Action_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Left Strafe.fbx",
+        "name":  "Left Strafe",
+        "zh":  "跑步向左侧移（原地）",
+        "category":  "25_Action_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Right Strafe.fbx",
+        "name":  "Right Strafe",
+        "zh":  "跑步向右侧移（原地）",
+        "category":  "25_Action_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Low Crawl.fbx",
+        "name":  "Low Crawl",
+        "zh":  "匍匐前进（原地）",
+        "category":  "25_Action_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Backflip.fbx",
+        "name":  "Backflip",
+        "zh":  "后空翻",
+        "category":  "25_Action_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Freehang Climb.fbx",
+        "name":  "Freehang Climb",
+        "zh":  "边缘悬挂爬上",
+        "category":  "25_Action_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Sword And Shield Idle.fbx",
+        "name":  "Sword And Shield Idle",
+        "zh":  "剑盾待机",
+        "category":  "25_Action_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Sword And Shield Block.fbx",
+        "name":  "Sword And Shield Block",
+        "zh":  "剑盾格挡",
+        "category":  "25_Action_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Uppercut.fbx",
+        "name":  "Uppercut",
+        "zh":  "上勾拳",
+        "category":  "25_Action_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Roundhouse Kick.fbx",
+        "name":  "Roundhouse Kick",
+        "zh":  "回旋踢",
+        "category":  "25_Action_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "25_Action_Plus/Stumble Backwards.fbx",
+        "name":  "Stumble Backwards",
+        "zh":  "受击向后踉跄摔倒",
+        "category":  "25_Action_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Reacting.fbx",
+        "name":  "Reacting",
+        "zh":  "突然惊吓反应",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Agony.fbx",
+        "name":  "Agony",
+        "zh":  "痛苦抱头挣扎",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Standing Arguing.fbx",
+        "name":  "Standing Arguing",
+        "zh":  "站着争吵/辩论",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Yelling.fbx",
+        "name":  "Yelling",
+        "zh":  "怒吼/大喊",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Holding Walk.fbx",
+        "name":  "Holding Walk",
+        "zh":  "搬运物品走路（原地）",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Lifting.fbx",
+        "name":  "Lifting",
+        "zh":  "弯腰拾起/抬起端详",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Sitting Angry.fbx",
+        "name":  "Sitting Angry",
+        "zh":  "坐着生气",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Sitting Disbelief.fbx",
+        "name":  "Sitting Disbelief",
+        "zh":  "坐着难以置信",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Drunk Walk.fbx",
+        "name":  "Drunk Walk",
+        "zh":  "醉酒走路（原地）",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Swagger Walk.fbx",
+        "name":  "Swagger Walk",
+        "zh":  "自信大摇大摆走（原地）",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Catwalk Walk Forward.fbx",
+        "name":  "Catwalk Walk Forward",
+        "zh":  "走秀/模特步（原地）",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Zombie Walk.fbx",
+        "name":  "Zombie Walk",
+        "zh":  "丧尸走路（原地）",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Zombie Attack.fbx",
+        "name":  "Zombie Attack",
+        "zh":  "丧尸挥爪攻击",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "26_Character_Daily_Plus/Guitar Playing.fbx",
+        "name":  "Guitar Playing",
+        "zh":  "弹吉他",
+        "category":  "26_Character_Daily_Plus",
+        "inPlace":  false,
+        "withSkin":  false
+    }
 ]
