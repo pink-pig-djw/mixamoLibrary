@@ -2022,5 +2022,245 @@
         "category":  "26_Character_Daily_Plus",
         "inPlace":  false,
         "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Standing 2H Magic Attack 01.fbx",
+        "name":  "Standing 2H Magic Attack 01",
+        "zh":  "双手魔法攻击",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Standing 2H Magic Area Attack 01.fbx",
+        "name":  "Standing 2H Magic Area Attack 01",
+        "zh":  "双手范围魔法/大招施法",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Standing 1H Cast Spell 01.fbx",
+        "name":  "Standing 1H Cast Spell 01",
+        "zh":  "单手向上吟唱施法",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Great Sword Idle.fbx",
+        "name":  "Great Sword Idle",
+        "zh":  "大剑持械待机",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Great Sword Run.fbx",
+        "name":  "Great Sword Run",
+        "zh":  "大剑持械跑（原地）",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Great Sword Walk.fbx",
+        "name":  "Great Sword Walk",
+        "zh":  "大剑持械走（原地）",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  true,
+        "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Great Sword Blocking.fbx",
+        "name":  "Great Sword Blocking",
+        "zh":  "大剑格挡",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Standing Aim Overdraw.fbx",
+        "name":  "Standing Aim Overdraw",
+        "zh":  "拉满弓蓄力瞄准",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Standing Aim Recoil.fbx",
+        "name":  "Standing Aim Recoil",
+        "zh":  "射箭松弦",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Taunt.fbx",
+        "name":  "Taunt",
+        "zh":  "战斗挑衅",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Piano Playing.fbx",
+        "name":  "Piano Playing",
+        "zh":  "弹钢琴",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Playing Drums.fbx",
+        "name":  "Playing Drums",
+        "zh":  "打架子鼓",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Singing.fbx",
+        "name":  "Singing",
+        "zh":  "唱歌（舞台走唱）",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Listening To Music.fbx",
+        "name":  "Listening To Music",
+        "zh":  "听音乐摇摆",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/House Dancing.fbx",
+        "name":  "House Dancing",
+        "zh":  "动感 House 舞",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Wave Hip Hop Dance.fbx",
+        "name":  "Wave Hip Hop Dance",
+        "zh":  "街舞波浪（Wave）",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Rumba Dancing.fbx",
+        "name":  "Rumba Dancing",
+        "zh":  "伦巴舞（女/循环）",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Macarena Dance.fbx",
+        "name":  "Macarena Dance",
+        "zh":  "马卡莲娜舞",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Push Up.fbx",
+        "name":  "Push Up",
+        "zh":  "俯卧撑",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Situps.fbx",
+        "name":  "Situps",
+        "zh":  "仰卧起坐",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Warming Up.fbx",
+        "name":  "Warming Up",
+        "zh":  "热身运动",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "29_Daily_Craft_Action/Working On Device.fbx",
+        "name":  "Working On Device",
+        "zh":  "双手操作/制作（编织/手工替代动作）",
+        "category":  "29_Daily_Craft_Action",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "29_Daily_Craft_Action/Rummaging.fbx",
+        "name":  "Rummaging",
+        "zh":  "伸手翻找物品",
+        "category":  "29_Daily_Craft_Action",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "29_Daily_Craft_Action/Opening A Lid.fbx",
+        "name":  "Opening A Lid",
+        "zh":  "打开箱盖/宝箱",
+        "category":  "29_Daily_Craft_Action",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "29_Daily_Craft_Action/Pick Fruit.fbx",
+        "name":  "Pick Fruit",
+        "zh":  "摘水果/伸手取物",
+        "category":  "29_Daily_Craft_Action",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "29_Daily_Craft_Action/Telling A Secret.fbx",
+        "name":  "Telling A Secret",
+        "zh":  "说悄悄话",
+        "category":  "29_Daily_Craft_Action",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "29_Daily_Craft_Action/Floating.fbx",
+        "name":  "Floating",
+        "zh":  "空中悬浮/失重漂浮",
+        "category":  "29_Daily_Craft_Action",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "29_Daily_Craft_Action/Flying.fbx",
+        "name":  "Flying",
+        "zh":  "空中飞行待机",
+        "category":  "29_Daily_Craft_Action",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "29_Daily_Craft_Action/Climbing To Top.fbx",
+        "name":  "Climbing To Top",
+        "zh":  "爬梯到顶端翻上站立",
+        "category":  "29_Daily_Craft_Action",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "29_Daily_Craft_Action/Fall Flat.fbx",
+        "name":  "Fall Flat",
+        "zh":  "向前扑倒摔趴",
+        "category":  "29_Daily_Craft_Action",
+        "inPlace":  false,
+        "withSkin":  false
     }
 ]

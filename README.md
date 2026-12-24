@@ -341,3 +341,44 @@
 - Zombie Walk.fbx — 丧尸走路（原地）
 - Zombie Attack.fbx — 丧尸挥爪攻击
 - Guitar Playing.fbx — 弹吉他
+
+## 27_Fantasy_Combat
+
+- Standing 2H Magic Attack 01.fbx — 双手魔法攻击
+- Standing 2H Magic Area Attack 01.fbx — 双手范围魔法/大招施法
+- Standing 1H Cast Spell 01.fbx — 单手向上吟唱施法
+- Great Sword Idle.fbx — 大剑持械待机
+- Great Sword Run.fbx — 大剑持械跑（原地）
+- Great Sword Walk.fbx — 大剑持械走（原地）
+- Great Sword Blocking.fbx — 大剑格挡
+- Standing Aim Overdraw.fbx — 拉满弓蓄力瞄准
+- Standing Aim Recoil.fbx — 射箭松弦
+- Taunt.fbx — 战斗挑衅
+
+## 28_Music_Dance_Fitness
+
+- Piano Playing.fbx — 弹钢琴
+- Playing Drums.fbx — 打架子鼓
+- Singing.fbx — 唱歌（舞台走唱）
+- Listening To Music.fbx — 听音乐摇摆
+- House Dancing.fbx — 动感 House 舞
+- Wave Hip Hop Dance.fbx — 街舞波浪（Wave）
+- Rumba Dancing.fbx — 伦巴舞（女/循环）
+- Macarena Dance.fbx — 马卡莲娜舞
+- Push Up.fbx — 俯卧撑
+- Situps.fbx — 仰卧起坐
+- Warming Up.fbx — 热身运动
+
+## 29_Daily_Craft_Action
+
+- Working On Device.fbx — 双手操作/制作（编织/手工替代动作）
+- Rummaging.fbx — 伸手翻找物品
+- Opening A Lid.fbx — 打开箱盖/宝箱
+- Pick Fruit.fbx — 摘水果/伸手取物
+- Telling A Secret.fbx — 说悄悄话
+- Floating.fbx — 空中悬浮/失重漂浮
+- Flying.fbx — 空中飞行待机
+- Climbing To Top.fbx — 爬梯到顶端翻上站立
+- Fall Flat.fbx — 向前扑倒摔趴
+
+> 注：Mixamo 官方库中暂未收录直接对应的「编织 / 针织 / 缝纫（Knitting / Weaving / Sewing）」动作，已用 `Working On Device.fbx` 作为双手制作类替代动作。
