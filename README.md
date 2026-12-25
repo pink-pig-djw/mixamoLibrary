@@ -264,6 +264,8 @@
 - Jumping Jacks.fbx — 开合跳（早操）
 - Swing Dancing.fbx — 摇摆舞
 - Salsa Dancing - Female.fbx — 萨尔萨（女）
+- Skateboarding.fbx — 滑板蹬地滑行
+- Soccer Tackle.fbx — 足球滑铲
 
 ## 22_Work_Scenery
 
@@ -354,6 +356,7 @@
 - Standing Aim Overdraw.fbx — 拉满弓蓄力瞄准
 - Standing Aim Recoil.fbx — 射箭松弦
 - Taunt.fbx — 战斗挑衅
+- Great Sword Slide Attack.fbx — 大剑奔跑滑铲攻击
 
 ## 28_Music_Dance_Fitness
 
@@ -368,6 +371,7 @@
 - Push Up.fbx — 俯卧撑
 - Situps.fbx — 仰卧起坐
 - Warming Up.fbx — 热身运动
+- Slide Hip Hop Walk.fbx — 滑步前行（原地）
 
 ## 29_Daily_Craft_Action
 

@@ -2262,5 +2262,37 @@
         "category":  "29_Daily_Craft_Action",
         "inPlace":  false,
         "withSkin":  false
+    },
+    {
+        "file":  "27_Fantasy_Combat/Great Sword Slide Attack.fbx",
+        "name":  "Great Sword Slide Attack",
+        "zh":  "大剑奔跑滑铲攻击",
+        "category":  "27_Fantasy_Combat",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "21_Sport_Dance/Skateboarding.fbx",
+        "name":  "Skateboarding",
+        "zh":  "滑板蹬地滑行",
+        "category":  "21_Sport_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "21_Sport_Dance/Soccer Tackle.fbx",
+        "name":  "Soccer Tackle",
+        "zh":  "足球滑铲",
+        "category":  "21_Sport_Dance",
+        "inPlace":  false,
+        "withSkin":  false
+    },
+    {
+        "file":  "28_Music_Dance_Fitness/Slide Hip Hop Walk.fbx",
+        "name":  "Slide Hip Hop Walk",
+        "zh":  "滑步前行（原地）",
+        "category":  "28_Music_Dance_Fitness",
+        "inPlace":  true,
+        "withSkin":  false
     }
 ]
